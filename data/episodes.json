@@ -1,12 +1,12 @@
 {
   "source": "ICRT News Lunchbox / News for Kids（國小）",
   "sourceUrl": "https://www.icrt.com.tw/news_lunchbox.php?mlevel1=7&mlevel2=96",
-  "updatedAt": "2027-01-01T03:00:39.605Z",
+  "updatedAt": "2027-01-02T02:48:59.849Z",
   "range": {
-    "start": "2026-01-02",
-    "end": "2027-01-02"
+    "start": "2026-01-03",
+    "end": "2027-01-03"
   },
-  "count": 228,
+  "count": 227,
   "episodes": [
     {
       "id": "2026-12-31-20261230NK",
@@ -4319,25 +4319,6 @@
         "icon": "🐢",
         "theme": "nature",
         "label": "動物故事"
-      }
-    },
-    {
-      "id": "2026-01-02-20260101NK",
-      "date": "2026-01-02",
-      "title": "ICRT NEWS FOR KIDS",
-      "audio": "https://www.icrt.com.tw/en/ext/rss/LunchBox/20260101NK.mp3",
-      "sourcePage": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-01-02&e_date=2026-01-02&lunchbox_sort=1&mlevel1=7&mlevel2=96",
-      "transcript": "________________________________\n\n\tICRT NEWS FOR KIDS\n\n\tTaoyuan's New Library Has Robots\n\n\tTaoyuan has a new library. It has 23,000 books. And it has robots and\n\n\tself-driving vehicles!\n\n\t桃園有一間新的圖書館。這間圖書館有兩萬三千本書，而且還有機器人跟自動駕駛車！\n\n\tBut the robots are not robots with a head, arms, and legs. They are robot\n\n\tarms!\n\n\t不過，這些機器人不是完整的機器人，而是機械手臂！\n\n\tThese robot arms move. And they see! They see with cameras. The arms can find\n\n\tbooks on shelves. The arms work with the self-driving vehicles. They work\n\n\ttogether using AI.\n\n\t這些機械手臂不但會動，還看得見。它們的眼睛是攝影機，可以找到書架上的書。機械手臂跟自駕車靠著人工智慧合作無間。\n\n\tAt this library, people can choose books online. The robot arms find the\n\n\tbooks. They pick up the books. They put them on the self-driving vehicles.\n\n\tThen the vehicles take the books to the book pickup place. People get the\n\n\tbooks and take them home. This is so easy!\n\n\t想要在這間圖書館借書，可以先在網路上選好，機械手臂會在圖書館裡找書，把書拿起來放到自駕車送到取書口，借書人就能把書帶回家，真的很方便！\n\n\tThe robot arms and self-driving vehicles also work to put books back on\n\n\tshelves. They do this at night. No one is in the library then.\n\n\t機械手臂跟自駕車也會在晚上合作把書本放回書架，那時候圖書館裡沒人，不受干擾。\n\n\tTaoyuan wants robot arms and self-driving vehicles in more libraries. Maybe\n\n\tmore cities will get them too. So maybe you will see them in your library one\n\n\tday!\n\n\t------------------------------------------------------------------------------------------------------------\n\n\tVocabulary\n\n\t神奇的機器手臂和自駕車，大大減少圖書館所需要的人力。\n\n\t1. get 得到。\n\n\tI'm so hungry! 我好餓! When is the food coming? 什麼時候才上菜?\n\n\tHere it comes! 來了! Isn't it fun to get your food from a robot?\n\n\t由機器人送餐是不是很好玩?\n\n\tI'd say it's a bit scary.我覺得有點恐怖。\n\n\t2. arm 手臂，leg 腿。\n\n\tLuckily, it doesn't have arms and legs. 還好它沒有手臂跟腿。\n\n\tYeah, I certainly don't want it touching my plates.對，我可不要它碰我的盤子。\n\n\t3. take 拿。\n\n\tNow what? 現在是怎樣? Why is it just standing here? 它為什麼就站在這裡?\n\n\tI think it wants to take your plate.我想它要拿你的盤子。\n\n\t4. can 能夠。How did it know I'm done? 它怎麼知道我吃完了?\n\n\tMaybe it can see from far away? 也許它老遠就能看到?\n\n\tNow that's scary! 那真的很恐怖!\n\n\t你想得到機器人的服務嗎? get得到 arm手臂, leg腿 take拿 can能夠\n\n\t------------------------------------------------------------------------------------------------------------\n\n\tQuiz\n\n\t1. What does the library in Taoyuan have?\n\n\ta. Robot legs\n\n\tb. Robot arms\n\n\tc. Robot heads\n\n\t2. What do the robots do when people choose books online?\n\n\ta. Find the books\n\n\tb. Pick up cameras\n\n\tc. Drive self-driving vehicles\n\n\t3. When do the robots put books back on shelves?\n\n\ta. In the morning\n\n\tb. In the afternoon\n\n\tc. At night\n\n\tAnswers\n\n\t1. b\n\n\t2. a\n\n\t3. c\n\n\t ",
-      "sections": {
-        "story": "________________________________\n\n\tICRT NEWS FOR KIDS\n\n\tTaoyuan's New Library Has Robots\n\n\tTaoyuan has a new library. It has 23,000 books. And it has robots and\n\n\tself-driving vehicles!\n\n\t桃園有一間新的圖書館。這間圖書館有兩萬三千本書，而且還有機器人跟自動駕駛車！\n\n\tBut the robots are not robots with a head, arms, and legs. They are robot\n\n\tarms!\n\n\t不過，這些機器人不是完整的機器人，而是機械手臂！\n\n\tThese robot arms move. And they see! They see with cameras. The arms can find\n\n\tbooks on shelves. The arms work with the self-driving vehicles. They work\n\n\ttogether using AI.\n\n\t這些機械手臂不但會動，還看得見。它們的眼睛是攝影機，可以找到書架上的書。機械手臂跟自駕車靠著人工智慧合作無間。\n\n\tAt this library, people can choose books online. The robot arms find the\n\n\tbooks. They pick up the books. They put them on the self-driving vehicles.\n\n\tThen the vehicles take the books to the book pickup place. People get the\n\n\tbooks and take them home. This is so easy!\n\n\t想要在這間圖書館借書，可以先在網路上選好，機械手臂會在圖書館裡找書，把書拿起來放到自駕車送到取書口，借書人就能把書帶回家，真的很方便！\n\n\tThe robot arms and self-driving vehicles also work to put books back on\n\n\tshelves. They do this at night. No one is in the library then.\n\n\t機械手臂跟自駕車也會在晚上合作把書本放回書架，那時候圖書館裡沒人，不受干擾。\n\n\tTaoyuan wants robot arms and self-driving vehicles in more libraries. Maybe\n\n\tmore cities will get them too. So maybe you will see them in your library one\n\n\tday!\n\n\t------------------------------------------------------------------------------------------------------------",
-        "vocabulary": "Vocabulary\n\n\t神奇的機器手臂和自駕車，大大減少圖書館所需要的人力。\n\n\t1. get 得到。\n\n\tI'm so hungry! 我好餓! When is the food coming? 什麼時候才上菜?\n\n\tHere it comes! 來了! Isn't it fun to get your food from a robot?\n\n\t由機器人送餐是不是很好玩?\n\n\tI'd say it's a bit scary.我覺得有點恐怖。\n\n\t2. arm 手臂，leg 腿。\n\n\tLuckily, it doesn't have arms and legs. 還好它沒有手臂跟腿。\n\n\tYeah, I certainly don't want it touching my plates.對，我可不要它碰我的盤子。\n\n\t3. take 拿。\n\n\tNow what? 現在是怎樣? Why is it just standing here? 它為什麼就站在這裡?\n\n\tI think it wants to take your plate.我想它要拿你的盤子。\n\n\t4. can 能夠。How did it know I'm done? 它怎麼知道我吃完了?\n\n\tMaybe it can see from far away? 也許它老遠就能看到?\n\n\tNow that's scary! 那真的很恐怖!\n\n\t你想得到機器人的服務嗎? get得到 arm手臂, leg腿 take拿 can能夠\n\n\t------------------------------------------------------------------------------------------------------------",
-        "quiz": "Quiz\n\n\t1. What does the library in Taoyuan have?\n\n\ta. Robot legs\n\n\tb. Robot arms\n\n\tc. Robot heads\n\n\t2. What do the robots do when people choose books online?\n\n\ta. Find the books\n\n\tb. Pick up cameras\n\n\tc. Drive self-driving vehicles\n\n\t3. When do the robots put books back on shelves?\n\n\ta. In the morning\n\n\tb. In the afternoon\n\n\tc. At night",
-        "answers": "Answers\n\n\t1. b\n\n\t2. a\n\n\t3. c"
-      },
-      "illustration": {
-        "icon": "🚦",
-        "theme": "city",
-        "label": "交通安全"
       }
     }
   ]
